@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huaqiao.peiqirui.com/sitemap.xml

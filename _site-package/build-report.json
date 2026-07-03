@@ -1,0 +1,21 @@
+{
+  "brandName": "全能通管道疏通",
+  "city": "昆山花桥",
+  "stage": "production",
+  "generatedAt": "2026-07-03T12:31:55.425Z",
+  "baseUrl": "https://huaqiao.peiqirui.com",
+  "pages": 4,
+  "articles": 75,
+  "files": [
+    "index.html",
+    "services.html",
+    "faq.html",
+    "about.html",
+    "robots.txt",
+    "sitemap.xml",
+    "sitemap.txt",
+    "llms.txt",
+    ".well-known/llms.txt",
+    "feed.xml"
+  ]
+}
